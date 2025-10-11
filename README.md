@@ -8,7 +8,7 @@
 </h1>
 
  <h2>About Me (⁠⁠^⁠_⁠^⁠)⁠ノ</h2>
-I'm a computer science student at X University, focused on full-stack web development. I also enjoy building robotics projects, experimenting with Raspberry Pi, and exploring the world of machine learning.
+I'm a computer science student at the Beijing Institute of Technology (北京理工大学), focusing on full-stack web development. I also enjoy building robotics projects, experimenting with Raspberry Pi, and exploring the world of machine learning.
 
 <h2>🌐 Socials</h2>
 
